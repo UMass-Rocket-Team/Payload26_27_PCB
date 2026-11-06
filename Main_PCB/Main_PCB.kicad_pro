@@ -662,7 +662,7 @@
         "uuid": "f3d29603-c65a-4598-a6ad-e7e74f20c572"
       }
     ],
-    "used_designators": "IC1,Module1,J1-2,#PWR1-2,U1-3",
+    "used_designators": "IC1,Module1,J1-2,#PWR1-4,U1-3",
     "variants": []
   },
   "sheets": [
