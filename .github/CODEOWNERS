@@ -1,0 +1,15 @@
+# Code owners for Payload26_27_PCB
+# Later lines override earlier ones, so the catch-all goes first.
+
+# Everything not listed below (project file, PCB layout, libraries, README)
+* @DavidP175
+
+# Main (root) schematic sheet
+Main_PCB/Main_PCB.kicad_sch @noahm1008 @DavidP175
+
+# Battery to VBUS sheet
+Main_PCB/battery_to_vbus.kicad_sch @tamannachandak1 @DavidP175
+
+# VBUS loads sheet
+Main_PCB/vbus_loads.kicad_sch @VadimDvdv @DavidP175
+
