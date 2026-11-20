@@ -3242,10 +3242,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "15e7db4b-222f-46e9-8de8-91d2910a58e2")
 		(property "Reference" "C2"
-			(at 80.01 36.8299 0)
+			(at 78.74 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3255,8 +3254,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 80.01 39.3699 0)
+		(property "Value" "4700uF 50V (TBD)"
+			(at 77.47 41.656 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4663,7 +4662,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SL56AFL-TP"
 			(at 76.2 24.4474 90)
 			(show_name no)
 			(do_not_autoplace no)
