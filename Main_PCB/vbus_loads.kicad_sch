@@ -2102,22 +2102,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "EN is tied directly to VIN and R303 is shorted.\n Is the voltage divider intented or should EN be connected to VIN?\n - David"
-		(exclude_from_sim no)
-		(at 121.666 27.178 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "932e309e-a789-4983-a91b-0e70e6fedf9b")
-	)
-	(junction
-		(at 125.73 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1477b175-9016-45a9-bad4-90528c2f903a")
-	)
 	(junction
 		(at 196.85 59.69)
 		(diameter 0)
@@ -2129,6 +2113,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ecca600-fe9e-446c-9cb8-e0b604de8278")
+	)
+	(junction
+		(at 85.09 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2972960c-e01a-4d6a-8d33-ef80005361c1")
 	)
 	(junction
 		(at 36.83 31.75)
@@ -2177,24 +2167,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75425ac8-8076-4bbc-b5df-94d467fbce4f")
-	)
-	(junction
-		(at 125.73 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f2813c4-7777-4bcc-8d43-4c386662e7c7")
-	)
-	(junction
-		(at 85.09 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "806b1313-a18b-4da9-8038-e88f58e51547")
-	)
-	(junction
-		(at 111.76 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "829b55cc-7128-4ecc-ac0d-5e955a6802a7")
 	)
 	(junction
 		(at 99.06 31.75)
@@ -2280,12 +2252,6 @@
 		(color 0 0 0 0)
 		(uuid "f8c6d9c0-b653-4c57-8803-8a9cea5c3a6e")
 	)
-	(junction
-		(at 118.11 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd4d4766-1ce7-4bf9-9d69-c0d0c39af4b7")
-	)
 	(no_connect
 		(at 173.99 73.66)
 		(uuid "d1871af9-2574-46a2-940e-c80eac4e4708")
@@ -2339,16 +2305,6 @@
 			(type default)
 		)
 		(uuid "12bfc13c-8369-48e8-9665-73200cc99a43")
-	)
-	(wire
-		(pts
-			(xy 111.76 46.99) (xy 111.76 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1471476d-962d-41e0-8914-663529e8cb48")
 	)
 	(wire
 		(pts
@@ -2592,16 +2548,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 45.72) (xy 125.73 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79b067f7-d36f-4d5b-8b44-4286b3c15641")
-	)
-	(wire
-		(pts
 			(xy 219.71 44.45) (xy 219.71 48.26)
 		)
 		(stroke
@@ -2639,16 +2585,6 @@
 			(type default)
 		)
 		(uuid "8d14d979-c821-4029-a3eb-66347c4b5343")
-	)
-	(wire
-		(pts
-			(xy 85.09 31.75) (xy 85.09 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fc7385c-ae39-45cc-b0f4-8bf529022f08")
 	)
 	(wire
 		(pts
@@ -2752,6 +2688,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 31.75) (xy 90.17 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a949c877-5e89-4d36-bbce-0819126a0346")
+	)
+	(wire
+		(pts
 			(xy 191.77 44.45) (xy 196.85 44.45)
 		)
 		(stroke
@@ -2782,7 +2728,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 31.75) (xy 90.17 31.75)
+			(xy 80.01 31.75) (xy 85.09 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2809,16 +2755,6 @@
 			(type default)
 		)
 		(uuid "b1d68554-8264-49c2-91b5-42a1ae77450d")
-	)
-	(wire
-		(pts
-			(xy 85.09 45.72) (xy 111.76 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b58372f0-881c-4ef8-bdc0-76143a5b21d1")
 	)
 	(wire
 		(pts
@@ -2882,13 +2818,13 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 67.31) (xy 118.11 67.31)
+			(xy 85.09 45.72) (xy 85.09 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c01bc997-dcbc-442f-be8f-8d50a5730e1d")
+		(uuid "c0e3414b-76e7-4992-9890-15776f62b810")
 	)
 	(wire
 		(pts
@@ -2902,6 +2838,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 45.72) (xy 133.35 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c17a4fb2-90db-45dd-9272-bcd90522666e")
+	)
+	(wire
+		(pts
 			(xy 133.35 57.15) (xy 125.73 57.15)
 		)
 		(stroke
@@ -2912,16 +2858,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 54.61) (xy 111.76 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbd9279d-57bc-46c7-ae00-585901f8f890")
-	)
-	(wire
-		(pts
 			(xy 226.06 44.45) (xy 226.06 48.26)
 		)
 		(stroke
@@ -2929,16 +2865,6 @@
 			(type default)
 		)
 		(uuid "cc4aad5b-124e-4fe1-b377-efcfd051fda4")
-	)
-	(wire
-		(pts
-			(xy 80.01 31.75) (xy 85.09 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfdb0b0f-cc3a-44d5-8ee7-afc3b31bff9d")
 	)
 	(wire
 		(pts
@@ -2962,7 +2888,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 38.1) (xy 124.46 38.1)
+			(xy 124.46 38.1) (xy 132.08 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3009,16 +2935,6 @@
 			(type default)
 		)
 		(uuid "e24f1570-d072-457e-a621-37b3f25419b4")
-	)
-	(wire
-		(pts
-			(xy 125.73 45.72) (xy 133.35 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4d19920-dd20-4950-98a6-4f0d5a4f7acc")
 	)
 	(wire
 		(pts
@@ -3119,16 +3035,6 @@
 			(type default)
 		)
 		(uuid "ff6e3d8d-a710-4401-84fd-fe5993df3e7a")
-	)
-	(wire
-		(pts
-			(xy 125.73 38.1) (xy 132.08 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff8785f5-6eb4-4656-bf57-5e730a305579")
 	)
 	(symbol
 		(lib_id "power:VBUS")
@@ -4469,7 +4375,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "574c173b-f472-4819-8e8e-bd2331155510")
 		(property "Reference" "#FLG0301"
 			(at 80.01 29.845 0)
@@ -4483,7 +4388,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 80.01 26.67 0)
+			(at 80.01 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4691,87 +4596,6 @@
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572/cc65a7d5-436b-4ad2-a543-dbe936bb0f3d"
 					(reference "C304")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 111.76 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73f0eb02-899b-46aa-9be3-bb4c08730a1c")
-		(property "Reference" "R301"
-			(at 113.284 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 113.284 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.982 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 111.76 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f43134b9-a2ba-43e2-b6de-3f6bd1ac0bc2")
-		)
-		(pin "2"
-			(uuid "48a80e8d-94ad-46aa-bfa3-d9a4547016c2")
-		)
-		(instances
-			(project "Main_PCB"
-				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572/cc65a7d5-436b-4ad2-a543-dbe936bb0f3d"
-					(reference "R301")
 					(unit 1)
 				)
 			)
@@ -5730,87 +5554,6 @@
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572/cc65a7d5-436b-4ad2-a543-dbe936bb0f3d"
 					(reference "D301")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 125.73 41.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cafaa137-42b4-4694-86e6-1cb70789e182")
-		(property "Reference" "R303"
-			(at 127.254 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 127.254 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.952 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 125.73 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "edff04b2-6623-426c-95dc-ecd5b110606d")
-		)
-		(pin "2"
-			(uuid "78a4c39d-fef0-41f7-80e8-0313918ce002")
-		)
-		(instances
-			(project "Main_PCB"
-				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572/cc65a7d5-436b-4ad2-a543-dbe936bb0f3d"
-					(reference "R303")
 					(unit 1)
 				)
 			)
