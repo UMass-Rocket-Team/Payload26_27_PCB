@@ -695,6 +695,921 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "BNO085_1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U101"
+				(at 0 25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BNO085"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "BNO085:IC_BNO085"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/BNO085_Hillcrest_Laboratories-.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Accelerometer, Gyroscope, Magnetometer, 9 Axis Sensor I²C, SPI, UART Output"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BNO085_Hillcrest_Laboratories-.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Hillcrest Laboratories,"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1.18mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "BNO085"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "v1.17"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "TFLGA-28 Hillcrest Laboratories"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/BNO085/Hillcrest+Laboratories%252C+Inc./view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "BNO085_1_0_0"
+				(rectangle
+					(start -25.4 20.32)
+					(end 25.4 -22.86)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 30.48 -20.32 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 30.48 17.78 180)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -30.48 0 0)
+					(length 5.08)
+					(name "~{BOOT}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -30.48 -2.54 0)
+					(length 5.08)
+					(name "PS1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -30.48 -5.08 0)
+					(length 5.08)
+					(name "PS0/WAKE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -7.62 180)
+					(length 5.08)
+					(name "CAP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -30.48 -7.62 0)
+					(length 5.08)
+					(name "CLKSEL0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 30.48 -2.54 180)
+					(length 5.08)
+					(name "~{RST}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -30.48 2.54 0)
+					(length 5.08)
+					(name "~{H_INT}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional clock
+					(at 30.48 5.08 180)
+					(length 5.08)
+					(name "ENV_SCL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 30.48 2.54 180)
+					(length 5.08)
+					(name "ENV_SDA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -30.48 10.16 0)
+					(length 5.08)
+					(name "SA0/H_MOSI"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -30.48 -10.16 0)
+					(length 5.08)
+					(name "~{H_CS}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -30.48 5.08 0)
+					(length 5.08)
+					(name "H_SCL/SCK/RX"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -30.48 7.62 0)
+					(length 5.08)
+					(name "H_SDA/H_MISO/TX"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -30.48 -15.24 0)
+					(length 5.08)
+					(hide yes)
+					(name "RESV_NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 30.48 -17.78 180)
+					(length 5.08)
+					(name "GNDIO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 30.48 10.16 180)
+					(length 5.08)
+					(name "XIN32"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 30.48 15.24 180)
+					(length 5.08)
+					(name "VDDIO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "BNO085_1_1_0"
+				(pin passive line
+					(at 30.48 7.62 180)
+					(length 5.08)
+					(name "XOUT32/CLKSEL1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x03_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03_Socket"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x07_Socket"
 			(pin_names
 				(offset 1.016)
@@ -1078,6 +1993,483 @@
 						)
 					)
 					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x09_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x09_Socket"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x09, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x09_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 10.16) (xy -0.508 10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 7.62) (xy -0.508 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -10.16) (xy -0.508 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 9.652)
+					(mid -0.5058 10.16)
+					(end 0 10.668)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 7.112)
+					(mid -0.5058 7.62)
+					(end 0 8.128)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -10.668)
+					(mid -0.5058 -10.16)
+					(end 0 -9.652)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8586,6 +9978,36 @@
 		)
 		(uuid "6c3f968f-0376-48b6-b111-aeab64af8e18")
 	)
+	(text "Encoders won't be connected to pcb, \nthey will be connected to ESCs.\nYou can remove these"
+		(exclude_from_sim no)
+		(at 333.502 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8ec9333f-9bfb-47ee-b70f-d39def45b23b")
+	)
+	(text "We only need one BNO085"
+		(exclude_from_sim no)
+		(at 465.328 71.374 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c5aabe58-b0de-45a1-85fb-d8fb4efab3fc")
+	)
+	(text "connect these global nets\nfrom Tamannas sheet to GPIO"
+		(exclude_from_sim no)
+		(at 278.13 261.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ca9361a3-9c23-4165-a5a3-cd2c94be7046")
+	)
 	(junction
 		(at 632.46 288.29)
 		(diameter 0)
@@ -8597,12 +10019,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "013fdb8a-bd56-48a6-a50a-dda66a3a1551")
-	)
-	(junction
-		(at 510.54 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0661d717-2a34-4812-ac94-a2d700551112")
 	)
 	(junction
 		(at 632.46 184.15)
@@ -8815,12 +10231,6 @@
 		(uuid "5b1bef54-7e9d-4a29-bbb6-7c246cd77c9a")
 	)
 	(junction
-		(at 408.94 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60b90a5d-cec0-44d2-b7d4-5bfa46921767")
-	)
-	(junction
 		(at 340.36 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8863,6 +10273,12 @@
 		(uuid "6d5598f6-ab44-40ef-b3ea-1a4a2303ed48")
 	)
 	(junction
+		(at 295.91 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e63825e-52a7-429f-b56a-1e0970e8e8c4")
+	)
+	(junction
 		(at 448.31 347.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8885,12 +10301,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7acf3fd8-a29c-442a-930a-972cb76096b1")
-	)
-	(junction
-		(at 398.78 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7f879c53-0f5b-4a62-a8de-1af22f21db51")
 	)
 	(junction
 		(at 340.36 275.59)
@@ -8951,12 +10361,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9975cdc6-699e-46e9-b174-eef927504133")
-	)
-	(junction
-		(at 520.7 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9adcb904-fa2b-4fe6-ba98-c310f881e87d")
 	)
 	(junction
 		(at 408.94 232.41)
@@ -9167,6 +10571,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fba1372f-ef31-435d-86ce-7554f4bc5bdb")
+	)
+	(junction
+		(at 295.91 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbea1eab-eb2c-46b6-a5fe-df2391c078dd")
 	)
 	(no_connect
 		(at 454.66 297.18)
@@ -10200,6 +11610,16 @@
 	)
 	(wire
 		(pts
+			(xy 295.91 223.52) (xy 295.91 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d145f15-c296-4260-8b75-96f2aad38282")
+	)
+	(wire
+		(pts
 			(xy 328.93 331.47) (xy 328.93 328.93)
 		)
 		(stroke
@@ -10310,6 +11730,16 @@
 	)
 	(wire
 		(pts
+			(xy 295.91 205.74) (xy 295.91 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e4a4d0e-fabb-4a49-95ed-e306582a8037")
+	)
+	(wire
+		(pts
 			(xy 340.36 262.89) (xy 340.36 275.59)
 		)
 		(stroke
@@ -10380,6 +11810,16 @@
 	)
 	(wire
 		(pts
+			(xy 303.53 205.74) (xy 295.91 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25b04fa1-0637-4938-ac1b-a6b5e3af1826")
+	)
+	(wire
+		(pts
 			(xy 632.46 288.29) (xy 632.46 298.45)
 		)
 		(stroke
@@ -10417,6 +11857,16 @@
 			(type default)
 		)
 		(uuid "2b68fa71-9ff9-4737-8d62-55488bdd0c76")
+	)
+	(wire
+		(pts
+			(xy 349.25 168.91) (xy 340.36 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bac0f70-16e2-4c03-9c0c-28f5a283ee70")
 	)
 	(wire
 		(pts
@@ -10830,6 +12280,16 @@
 	)
 	(wire
 		(pts
+			(xy 303.53 223.52) (xy 295.91 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5061a09c-836d-418c-8f11-d8d41c150f6e")
+	)
+	(wire
+		(pts
 			(xy 431.8 120.65) (xy 455.93 120.65)
 		)
 		(stroke
@@ -10990,6 +12450,16 @@
 	)
 	(wire
 		(pts
+			(xy 303.53 208.28) (xy 295.91 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61eb10ee-683c-4cbe-bfd9-1b3b89859de9")
+	)
+	(wire
+		(pts
 			(xy 336.55 125.73) (xy 344.17 125.73)
 		)
 		(stroke
@@ -11120,6 +12590,16 @@
 	)
 	(wire
 		(pts
+			(xy 293.37 220.98) (xy 293.37 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b192baa-bcdc-4bd9-8c49-602144203d5e")
+	)
+	(wire
+		(pts
 			(xy 615.95 179.07) (xy 632.46 179.07)
 		)
 		(stroke
@@ -11197,6 +12677,16 @@
 			(type default)
 		)
 		(uuid "727c246e-ca4e-4544-ba06-bfdfc8552ce4")
+	)
+	(wire
+		(pts
+			(xy 340.36 168.91) (xy 340.36 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73007346-5411-4c9d-80d8-013b3e78feed")
 	)
 	(wire
 		(pts
@@ -11387,6 +12877,16 @@
 			(type default)
 		)
 		(uuid "84a69b77-b93d-4218-ab2e-740d86cf4e7e")
+	)
+	(wire
+		(pts
+			(xy 303.53 220.98) (xy 293.37 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c1a45f-5302-40c3-8c18-b83bc7ceeda1")
 	)
 	(wire
 		(pts
@@ -11800,16 +13300,6 @@
 	)
 	(wire
 		(pts
-			(xy 510.54 85.09) (xy 520.7 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5ae0080-1a9f-4c7c-a127-c9b12823ba80")
-	)
-	(wire
-		(pts
 			(xy 340.36 306.07) (xy 344.17 306.07)
 		)
 		(stroke
@@ -11847,6 +13337,16 @@
 			(type default)
 		)
 		(uuid "a73e5ec8-e6e0-4132-8ffb-7fb9bb54e8f3")
+	)
+	(wire
+		(pts
+			(xy 295.91 208.28) (xy 295.91 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7e8ae4c-c40f-4b9d-aaaa-500ff913b82e")
 	)
 	(wire
 		(pts
@@ -12197,16 +13697,6 @@
 			(type default)
 		)
 		(uuid "c895bc44-c66f-446a-9dfa-6b7f80db2035")
-	)
-	(wire
-		(pts
-			(xy 398.78 85.09) (xy 408.94 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca5b9863-6591-46a4-9213-6b35e1d197f8")
 	)
 	(wire
 		(pts
@@ -13138,6 +14628,30 @@
 			)
 		)
 	)
+	(global_label "FIX"
+		(shape input)
+		(at 303.53 213.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "476bb9cf-0c4a-4a09-afc6-352540d21333")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 297.6419 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "OUT_L"
 		(shape input)
 		(at 295.91 182.88 180)
@@ -13450,6 +14964,30 @@
 			)
 		)
 	)
+	(global_label "VBAT"
+		(shape input)
+		(at 303.53 210.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "76e51219-dd92-47ee-a76f-47e2cc32aa26")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 296.13 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "CC1"
 		(shape input)
 		(at 344.17 341.63 180)
@@ -13463,6 +15001,30 @@
 		(uuid "7c2118d9-575a-4a72-9c75-c9b6ca897b55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 337.4353 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "TX"
+		(shape input)
+		(at 303.53 215.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c66c2d5-1080-4ef0-8cf9-1c4f39908677")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 298.3677 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13495,6 +15057,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "PWR_ALERT"
+		(shape input)
+		(at 270.51 273.05 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a0420b1-d349-473a-997a-9841503c9a95")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.9575 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -13690,6 +15276,30 @@
 			)
 		)
 	)
+	(global_label "PPS"
+		(shape input)
+		(at 303.53 226.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae38b029-d508-453c-a9d2-5b8be84d1510")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 296.7953 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SD_DAT4"
 		(shape input)
 		(at 344.17 308.61 180)
@@ -13711,6 +15321,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "PWR_KILL"
+		(shape input)
+		(at 269.24 267.97 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba7637be-4356-4e87-971e-25623d4e3d47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 281.1152 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -13906,6 +15540,30 @@
 			)
 		)
 	)
+	(global_label "RX"
+		(shape input)
+		(at 303.53 218.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ec536069-2e44-4149-aac7-09b48af68e97")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 298.0653 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SD_DAT5"
 		(shape input)
 		(at 582.93 199.39 180)
@@ -13979,6 +15637,7 @@
 		)
 	)
 	(symbol
+		(lib_name "BNO085_1")
 		(lib_id "BNO085:BNO085")
 		(at 374.65 120.65 0)
 		(unit 1)
@@ -13990,7 +15649,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "030ea92b-e9a5-4a40-bc5e-2ae6868abec2")
-		(property "Reference" "U3"
+		(property "Reference" "U101"
 			(at 374.65 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14229,7 +15888,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "U3")
+					(reference "U101")
 					(unit 1)
 				)
 			)
@@ -14247,7 +15906,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c39449b-493d-4a67-9809-fa740f09d733")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR0132"
 			(at 556.26 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -14307,7 +15966,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR032")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -14325,7 +15984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0dfa8a3c-9a6c-4e76-a268-74a56fd29fdf")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR0106"
 			(at 308.61 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14385,7 +16044,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR037")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -14403,7 +16062,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f2e653f-805a-44d6-8033-0cb05296a1cb")
-		(property "Reference" "R3"
+		(property "Reference" "R103"
 			(at 326.39 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14467,7 +16126,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R3")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -14485,7 +16144,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "176ed5d7-9b07-4979-a3a4-c710ae32dd37")
-		(property "Reference" "R7"
+		(property "Reference" "R104"
 			(at 415.29 342.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14549,7 +16208,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R7")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -14567,7 +16226,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b85f623-dd9e-421c-9664-791da697ea52")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR0119"
 			(at 419.1 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14627,7 +16286,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR09")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -14644,7 +16303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bbbecb8-61c9-4492-8d24-823f27bbbe02")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0111"
 			(at 330.2 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -14704,7 +16363,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR01")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -14722,7 +16381,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "1e348292-8a89-4f17-835e-a69225fb0ea7")
-		(property "Reference" "R5"
+		(property "Reference" "R107"
 			(at 438.15 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14786,7 +16445,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R5")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -14804,7 +16463,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "299c9604-6666-44e8-ab6a-c4ab95097bcf")
-		(property "Reference" "C8"
+		(property "Reference" "C107"
 			(at 560.07 233.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14868,7 +16527,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "C8")
+					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -14886,7 +16545,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "314c77a9-6828-43d7-b0de-5cd3035a6e1f")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR0120"
 			(at 420.37 313.69 0)
 			(hide yes)
 			(show_name no)
@@ -14946,7 +16605,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR033")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -14964,7 +16623,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b05b131-c2ed-4492-9fce-3e16d24f5c5c")
-		(property "Reference" "U1"
+		(property "Reference" "U103"
 			(at 599.44 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15512,7 +17171,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "U1")
+					(reference "U103")
 					(unit 1)
 				)
 			)
@@ -15530,7 +17189,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c3201dd-1e07-4795-9533-af6dc34f6d0c")
-		(property "Reference" "U4"
+		(property "Reference" "U102"
 			(at 486.41 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15769,7 +17428,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "U4")
+					(reference "U102")
 					(unit 1)
 				)
 			)
@@ -15787,7 +17446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42b25b41-87b3-4457-9f89-0b6afeba8de9")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR0129"
 			(at 520.7 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15847,7 +17506,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR021")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -15865,7 +17524,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "437fd5bc-2593-4202-81e6-d98b4b2c4a13")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR0116"
 			(at 386.08 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -15925,7 +17584,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR011")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -15943,7 +17602,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4438ef25-e69f-4cf2-a8e1-0aedd3db1cb0")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR0125"
 			(at 448.31 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -16003,7 +17662,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR018")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -16021,7 +17680,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48af620c-7c86-4319-b389-9bd67be355ab")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR0136"
 			(at 632.46 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -16081,7 +17740,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR028")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -16099,7 +17758,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e4f03f6-e1a4-41f6-a6fe-da1443769045")
-		(property "Reference" "C6"
+		(property "Reference" "C105"
 			(at 514.35 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16163,7 +17822,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "C6")
+					(reference "C105")
 					(unit 1)
 				)
 			)
@@ -16181,7 +17840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52f2e110-daa2-4544-9507-d543d5add5cf")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR0122"
 			(at 435.61 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -16241,7 +17900,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR015")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -16259,7 +17918,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5518269a-c524-4bce-ba03-e7d899f20286")
-		(property "Reference" "C7"
+		(property "Reference" "C106"
 			(at 530.86 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16323,7 +17982,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "C7")
+					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -16340,7 +17999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5db9efc4-e007-46be-951b-16907dfd38a1")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR0124"
 			(at 441.96 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -16400,7 +18059,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR017")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -16418,7 +18077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60d26b71-1014-4759-977d-4712cd6b3afe")
-		(property "Reference" "R4"
+		(property "Reference" "R106"
 			(at 438.15 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16482,7 +18141,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R4")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -16500,7 +18159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63fcd30e-cbb3-41b0-9cd6-b4458c9431e0")
-		(property "Reference" "R2"
+		(property "Reference" "R102"
 			(at 326.39 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16564,7 +18223,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R2")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -16582,7 +18241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6490d18c-e831-4c40-b467-c073186aa20f")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR0121"
 			(at 422.91 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -16642,7 +18301,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR025")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -16660,7 +18319,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65637ffc-f57d-4436-8de4-2f2709e49ec7")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR0117"
 			(at 408.94 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -16720,7 +18379,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR08")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -16738,7 +18397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c887ac4-0080-4028-8c11-a3dedf793d2e")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR0110"
 			(at 328.93 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -16798,7 +18457,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR024")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -16816,7 +18475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a3921de-23a4-4bb0-82c6-18c545726d90")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR0137"
 			(at 632.46 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -16876,7 +18535,85 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR031")
+					(reference "#PWR0137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 293.37 229.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b9613ab-ab24-4c44-a86a-f18b937fbb68")
+		(property "Reference" "#PWR0103"
+			(at 293.37 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 293.37 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 293.37 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 293.37 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "460dfc44-ebfc-453a-a482-8a67557cd8cb")
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -16894,7 +18631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d079c00-cab2-4763-a215-a8dbbcca4571")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR0134"
 			(at 568.96 289.56 0)
 			(hide yes)
 			(show_name no)
@@ -16954,7 +18691,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR030")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -16972,7 +18709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "822e97b5-6a45-4af4-b994-0a3e9c8601cb")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR0135"
 			(at 600.71 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -17032,7 +18769,85 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR027")
+					(reference "#PWR0135")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 295.91 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87106b87-c684-4d63-b0fb-9a08aa9a2ac7")
+		(property "Reference" "#PWR0104"
+			(at 295.91 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 295.91 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 295.91 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "578ca274-3965-46c9-88b0-511dfe44ff70")
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -17050,7 +18865,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a57f045-1dc6-4d33-bb2a-7a000bfa90c3")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0112"
 			(at 336.55 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -17110,7 +18925,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR010")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -17128,7 +18943,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c02dd22-b904-41a2-91b9-1829f2bbe17d")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0107"
 			(at 323.85 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -17188,7 +19003,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR014")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -17206,7 +19021,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d109fca-76ce-4123-8975-a4a139068bd0")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR0130"
 			(at 527.05 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -17266,7 +19081,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR022")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -17284,7 +19099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92cf1345-196b-4cf8-990b-e17a41fef332")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR0131"
 			(at 530.86 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -17344,7 +19159,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR023")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -17362,7 +19177,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97dedbf7-1260-4f7b-ba71-9d22a7f52546")
-		(property "Reference" "Module1"
+		(property "Reference" "Module101"
 			(at 374.65 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18038,7 +19853,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "Module1")
+					(reference "Module101")
 					(unit 1)
 				)
 			)
@@ -18056,7 +19871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c7709d6-11e7-4fd7-9c90-90166ffc269d")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0114"
 			(at 373.38 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -18116,7 +19931,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR03")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -18134,7 +19949,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a101a34e-c233-44a9-b774-de2dca2f7206")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR0133"
 			(at 568.96 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -18194,7 +20009,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR029")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -18212,7 +20027,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5fc022b-4d62-4986-ba0c-72407268bef5")
-		(property "Reference" "C2"
+		(property "Reference" "C102"
 			(at 402.59 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18276,7 +20091,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "C2")
+					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -18294,7 +20109,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a729fadb-067a-467e-879f-2b07ec87070b")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR0101"
 			(at 290.83 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -18354,7 +20169,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR034")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -18372,7 +20187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af55a855-0655-44d4-89e6-95a4c029e2ce")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR0118"
 			(at 415.29 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18432,7 +20247,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR012")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -18450,7 +20265,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0c0b6fe-385b-4ea1-b42a-f012817073b0")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR0105"
 			(at 308.61 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -18510,7 +20325,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR036")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -18528,7 +20343,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b27b8859-fb39-430c-ae38-9e0e669541d3")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR0127"
 			(at 497.84 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18588,7 +20403,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR019")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -18606,7 +20421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4784640-d0aa-453b-982d-25d8f9e9400e")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0126"
 			(at 485.14 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -18666,7 +20481,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR04")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -18684,7 +20499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bde566e7-8828-44a6-abb3-2d75fc1bd916")
-		(property "Reference" "J2_R"
+		(property "Reference" "J2_R101"
 			(at 320.04 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18695,7 +20510,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x07_Socket"
+		(property "Value" "AS5600_R"
 			(at 320.04 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18763,7 +20578,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "J2_R")
+					(reference "J2_R101")
 					(unit 1)
 				)
 			)
@@ -18781,7 +20596,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c1026504-bd2a-4c1d-aa47-85f34510c74e")
-		(property "Reference" "C3"
+		(property "Reference" "C101"
 			(at 389.89 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18845,7 +20660,92 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "C3")
+					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Socket")
+		(at 354.33 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2ac57f3-52c5-43e1-ae53-a76c72b62595")
+		(property "Reference" "J102"
+			(at 355.6 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5010"
+			(at 355.6 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 354.33 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 354.33 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 354.33 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e856f76-6077-4e8b-8a6c-5782669d1a8d")
+		)
+		(pin "2"
+			(uuid "9563eb8c-44e7-4e98-9cfc-0f358afc0206")
+		)
+		(pin "3"
+			(uuid "479a8f39-2404-4958-b53c-858f1a9feb59")
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
+					(reference "J102")
 					(unit 1)
 				)
 			)
@@ -18863,7 +20763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf537549-fd5b-4339-9a00-7423c0e28825")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR0128"
 			(at 497.84 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -18923,7 +20823,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR020")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -18941,7 +20841,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfb4724d-65bd-41d4-90c2-caf88319c093")
-		(property "Reference" "J2_L"
+		(property "Reference" "J2_L101"
 			(at 302.26 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18952,7 +20852,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x07_Socket"
+		(property "Value" "AS5600_L"
 			(at 302.26 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19020,7 +20920,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "J2_L")
+					(reference "J2_L101")
 					(unit 1)
 				)
 			)
@@ -19038,7 +20938,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d038d030-9298-404f-806f-74f29ffef5de")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR0102"
 			(at 290.83 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -19098,7 +20998,85 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR035")
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 340.36 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1a41f79-c610-4216-aa00-9c0086ba9bd5")
+		(property "Reference" "#PWR0113"
+			(at 340.36 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 340.36 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "285ee49b-662a-4321-abb7-663ab412af8c")
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -19116,7 +21094,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d2f5463f-21e9-47c7-92e4-8a1f007204d1")
-		(property "Reference" "R1"
+		(property "Reference" "R101"
 			(at 326.39 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19180,7 +21158,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R1")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -19198,7 +21176,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc5e145f-11f3-433f-9f2a-1f5f1abb85f9")
-		(property "Reference" "Module1"
+		(property "Reference" "Module101"
 			(at 485.14 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19874,7 +21852,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "Module1")
+					(reference "Module101")
 					(unit 2)
 				)
 			)
@@ -19891,7 +21869,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0f01f40-7e27-4b7a-85e4-b499520a3825")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR0123"
 			(at 435.61 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -19951,7 +21929,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR016")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -19969,7 +21947,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eae4e497-be23-4552-9a5a-dc088dd7a02d")
-		(property "Reference" "R8"
+		(property "Reference" "R105"
 			(at 422.91 342.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20033,7 +22011,110 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R8")
+					(reference "R105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x09_Socket")
+		(at 308.61 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb098613-7c1e-4f10-899f-38b6b282fdd8")
+		(property "Reference" "J101"
+			(at 309.88 214.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PA1616D"
+			(at 309.88 217.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+			(at 308.61 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 308.61 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x09, script generated"
+			(at 308.61 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "1a035d66-df07-4401-a13c-8f22b635f192")
+		)
+		(pin "1"
+			(uuid "2ef2340b-d92f-4aff-8698-8defc52965fd")
+		)
+		(pin "5"
+			(uuid "396c5111-d44d-4016-977a-c8d9f0112903")
+		)
+		(pin "6"
+			(uuid "1fb4cdf5-51ef-4661-a46e-22598d32cf04")
+		)
+		(pin "8"
+			(uuid "d65ec6c9-600f-49df-bcfd-24df6e5bd3ab")
+		)
+		(pin "2"
+			(uuid "3e6a11a3-03a2-4911-9538-fbc105a5a5bd")
+		)
+		(pin "9"
+			(uuid "0f44d3ea-a1a5-4a64-99e2-d8366ed2a08b")
+		)
+		(pin "3"
+			(uuid "9590e1f6-4b3e-4bd7-b096-3f71831b50d4")
+		)
+		(pin "4"
+			(uuid "895be4b0-a5d7-48a1-80a7-e326ea970e70")
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
+					(reference "J101")
 					(unit 1)
 				)
 			)
@@ -20050,7 +22131,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4671b03-ebbe-4c91-a6d3-349ed3d4ce29")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR0108"
 			(at 323.85 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -20110,7 +22191,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR013")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -20128,7 +22209,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f51f553b-087d-4d13-be57-c0af82acb543")
-		(property "Reference" "R6"
+		(property "Reference" "R108"
 			(at 438.15 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20192,7 +22273,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "R6")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -20210,7 +22291,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6f055fe-cc48-4665-ae4c-471110708f09")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR0109"
 			(at 323.85 335.28 0)
 			(hide yes)
 			(show_name no)
@@ -20270,7 +22351,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR026")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -20288,7 +22369,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9cb1cce-8fb1-4032-9359-1a2aecef6f23")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR0115"
 			(at 386.08 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -20348,7 +22429,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "#PWR02")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -20366,7 +22447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd5e8c42-ff1c-4cae-9083-24027f85ddeb")
-		(property "Reference" "C4"
+		(property "Reference" "C103"
 			(at 419.1 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20430,7 +22511,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "C4")
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -20448,7 +22529,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff651492-baa8-4791-a25e-8709bb969881")
-		(property "Reference" "C5"
+		(property "Reference" "C104"
 			(at 501.65 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20512,7 +22593,7 @@
 		(instances
 			(project "Main_PCB"
 				(path "/f3d29603-c65a-4598-a6ad-e7e74f20c572"
-					(reference "C5")
+					(reference "C104")
 					(unit 1)
 				)
 			)
